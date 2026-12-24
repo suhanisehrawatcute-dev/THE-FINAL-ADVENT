@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tree of VOices</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+        <h1>Tree of Voices</h1>
+        <p id="=giftcount">0 musical ornaments hung</p>
+        <p id="placeHint" hidden>Tap anywhere on the tree to hang your fAbUlOuS ornament</p>
+        </header>
+    <main>
+        <div id="treeStage">
+            <img id="treeImg" src="tree.png" alt="CHRISTMAS TREE">
+        </div>
+<div class="tree-controls">
+    <button id="startPlacebuton">Hang a musical ornament!</button>
+    <button id="cancelPlaceButon" class="buton-sec" hidden>Cancle</button>
+</div>
+    </main>
+<dialog id="dearTheodosia">
+<form if="HAMILTONform">
+<h2>Add a musical ornament</h2>
+<label>
+    <input type="radio" name="ornament" value="gift1.png" checked>
+    <img src="gift1.png" alt="Ornament 1">
+</label>
+<label>
+    <input type="radio" name="ornament" value="gift2.png" checked>
+    <img src="gift2.png" alt="Ornament 2">
+</label>
+<label>
+    <input type="radio" name="ornament" value="gift3.png" checked>
+    <img src="gift3.png" alt="Ornament 3">
+</label>
+</fieldset>
+<label for="sendLetter">2. Your name</label>
+<input id="sendLetter" type="text" maxlength="30" placeholder="Enter thy name" required>
+<label>3. Pick a song, record a voice not, or upload audio</label>
+<div class="song-searchy">
+<input id="songQuery" type="text" placeholders="Search song or artists...">
+<button type="button" id="searchSongsButon">Search</button>
+</div>   
+<div id="songResults"></div>
+
+</body>
+</html>
