@@ -71,4 +71,24 @@ button {
     flex-direction: column;
     gap: 10px;
     text-align: left;}
-    
+HAMILTONform h2{
+    margin: 0 0 4px;
+color:04245d;}
+.ornament-choices{
+    border: 1px solid #dce3f0;
+    border-radius: 12px;
+    padding: 8px 12px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;}
+    .ornament-choices input{
+        width: 56px;
+        height: 56px;
+        padding: 4px;
+        object-fit: contain;
+        border: 3px solid transparent;
+        cursor: pointer;   }
+    .ornament-choicesinput:checked + img{
+        border-color: #15803d;
+        background-color: #dcfce7;
+    }
