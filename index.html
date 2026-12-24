@@ -9,7 +9,7 @@
     <body>
         <header>
         <h1>Tree of Voices</h1>
-        <p id="=giftcount">0 musical ornaments hung</p>
+        <p id="giftcount">0 musical ornaments hung</p>
         <p id="placeHint" hidden>Tap anywhere on the tree to hang your fAbUlOuS ornament</p>
         </header>
     <main>
@@ -22,18 +22,20 @@
 </div>
     </main>
 <dialog id="dearTheodosia">
-<form if="HAMILTONform">
+<form id="HAMILTONform">
 <h2>Add a musical ornament</h2>
+<fieldset class="ornament-choices">
+<legend>1. Choose an ornament</legend>
 <label>
     <input type="radio" name="ornament" value="gift1.png" checked>
     <img src="gift1.png" alt="Ornament 1">
 </label>
 <label>
-    <input type="radio" name="ornament" value="gift2.png" checked>
+    <input type="radio" name="ornament" value="gift2.png">
     <img src="gift2.png" alt="Ornament 2">
 </label>
 <label>
-    <input type="radio" name="ornament" value="gift3.png" checked>
+    <input type="radio" name="ornament" value="gift3.png">
     <img src="gift3.png" alt="Ornament 3">
 </label>
 </fieldset>
@@ -41,11 +43,11 @@
 <input id="sendLetter" type="text" maxlength="30" placeholder="Enter thy name" required>
 <label>3. Pick a song, record a voice not, or upload audio</label>
 <div class="song-searchy">
-<input id="songQuery" type="text" placeholders="Search song or artists...">
+<input id="songQuery" type="text" placeholder="Search song or artists...">
 <button type="button" id="searchSongsButon">Search</button>
 </div>   
 <div id="songResults"></div>
-<div c lass="ROOMWHEREITHAPPENED">
+<div class="ROOMWHEREITHAPPENED">
     <button type="button" id="micRecordButon">Record Voice (17s max)</button>
 <label for="audioUpload" class="upload-label">Upload Audio</label>
 <input id="audioUpload" type="file" accept="audio/*" hidden>
@@ -62,7 +64,7 @@
     <div class="ornament-frame">
         <div class="ornament-top"></div>
             <div class="ornament-shiny-top"></div>
-            <div class="ornament-globe"></div>
+            <div class="ornament-globe">
          <canvas id="snowyVisualizer" width="408" height="408"></canvas>   
     </div>
     </div>
