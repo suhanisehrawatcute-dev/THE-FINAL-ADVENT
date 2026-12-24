@@ -45,6 +45,39 @@
 <button type="button" id="searchSongsButon">Search</button>
 </div>   
 <div id="songResults"></div>
-
+<div c lass="ROOMWHEREITHAPPENED">
+    <button type="button" id="micRecordButon">Record Voice (17s max)</button>
+<label for="audioUpload" class="upload-label">Upload Audio</label>
+<input id="audioUpload" type="file" accept="audio/*" hidden>
+</div>
+<p id="selectedHAMILTONsong" class="status-text">No audio chose yet</p>
+<audio id="formPreviewplayer" controls hidden></audio>
+<div class="model-students">
+    <button type="submit">Hang on Tree</button>
+<button type="button" id="closeCreateButon" class="buton-sec">Cancel</button>
+</div>
+</form>
+</dialog>
+<dialog id="playerModal">
+    <div class="ornament-frame">
+        <div class="ornament-top"></div>
+            <div class="ornament-shiny-top"></div>
+            <div class="ornament-globe"></div>
+         <canvas id="snowyVisualizer" width="408" height="408"></canvas>   
+    </div>
+    </div>
+    <p id="playingTrackTitle" class="track-title"></p>
+    <p id="playingSenderName" class="sender-title"></p>
+    <audio id="ornamentAudio" crossorigin="anonymous" controls></audio>
+    <button id="closePlayerbuton" class="buton-sec">Close</button>
+</dialog>
+    <script>
+        ["firebase-app-compat.js", "firebase-database-compat.js", "app.js"].forEach(function (file, i) {
+            const s = document.createElement("script");
+            s.src = i < 2 ? "https://" + "gstatic.com" + "/firebasejs/10.12.2/" + file : file;
+            s.async = false;
+            document.body.appendChild(s);
+        });
+    </script>
 </body>
 </html>
