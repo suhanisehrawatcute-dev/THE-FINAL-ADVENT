@@ -70,16 +70,15 @@
     </div>
     <p id="playingTrackTitle" class="track-title"></p>
     <p id="playingSenderName" class="sender-title"></p>
-    <audio id="ornamentAudio" crossorigin="anonymous" controls></audio>
+    <audio id="ornamentAudio" controls></audio>
     <button id="closePlayerbuton" class="buton-sec">Close</button>
 </dialog>
     <script>
         ["firebase-app-compat.js", "firebase-database-compat.js", "app.js"].forEach(function (file, i) {
             const s = document.createElement("script");
-            s.src = i < 2 ? "https://" + "gstatic.com" + "/firebasejs/10.12.2/" + file : file;
+            s.src = i < 2 ? "https://" + "www." + "gstatic.com" + "/firebasejs/10.12.2/" + file : file;
             s.async = false;
-            document.body.appendChild(s);
-        });
+            document.body.appendChild(s);});
     </script>
 </body>
 </html>
